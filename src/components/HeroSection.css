@@ -1,0 +1,189 @@
+/* ==============================================
+   EXTRA — NAME RED COLOR STYLE
+   ============================================== */
+.first-name {
+  color: red;
+}
+
+.letter-red {
+  color: red;
+}
+
+
+
+/* ==============================================
+   DESKTOP VIEW
+   ============================================== */
+.hero-container {
+  width: 100%;
+  height: 100svh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 20px 80px;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.social-icons i {
+  margin-left: 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* CONTENT GRID */
+.hero-content {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+/* LEFT TEXT */
+.left h4 {
+  color: #b68cff;
+  font-size: 18px;
+}
+
+.left h1 {
+  font-size: 52px;
+  line-height: 62px;
+  font-weight: 800;
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-dark,
+.btn-light {
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-dark {
+  background: rgba(0,0,0,0.85);
+  color: white;
+}
+
+.btn-light {
+  background: rgba(255,255,255,0.95);
+  color: black;
+}
+
+
+
+/* ==============================================
+   RESPONSIVE IMAGE — AUTO SIZE
+   ============================================== */
+.hero-img {
+  width: 38vw;
+  max-width: 600px;
+  min-width: 350px;
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+  object-fit: contain;
+  z-index: 10;
+}
+
+
+
+/* ==============================================
+   MOBILE VIEW
+   ============================================== */
+@media (max-width: 768px) {
+  .hero-container {
+    padding: 20px;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin-top: 10px;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .left h4 {
+    font-size: 17px;
+  }
+
+  .left h1 {
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 10px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-top: 15px;
+  }
+
+  .btn-dark, .btn-light {
+    width: 100%;
+  }
+
+  .hero-img {
+    width: 80vw;
+    max-width: 380px;
+    min-width: 250px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    object-fit: contain;
+  }
+}
+
+
+
+/* ==============================================
+   SMALL PHONES
+   ============================================== */
+@media (max-width: 480px) {
+  .left h1 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .hero-img {
+    width: 110vw;
+    max-width: 500px;
+    min-width: 220px;
+  }
+}
+.first-name {
+  color: #ff2e9a;
+}
+
+.typing-red {
+  color: #2eeaff
+;
+  transition: 0.3s ease;
+}
